@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;    
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+#title {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
+    color: #444;
+}
+
+svg {
+    display: block;
+    margin: auto;
+    background: #ffffff;           
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+
+.bar {
+    fill: #74b9ff; 
+    transition: fill 0.2s, opacity 0.2s;
+}
+
+
+.bar:hover {
+    fill: #0984e3;
+    opacity: 0.85;
+}
+
+
+.tick text {
+    font-size: 12px;
+    fill: #555;
+}
+
+.tick line {
+    stroke: #ccc;
+}
+
+.domain {
+    stroke: #aaa;
+}
+
+
+#tooltip {
+    position: absolute;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    pointer-events: none;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 13px;
+}
